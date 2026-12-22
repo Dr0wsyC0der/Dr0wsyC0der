@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="400" height="164" viewBox="0 0 400 164" role="img" aria-label="404 — файл спит">
+  <defs>
+    <linearGradient id="sky" x2="0" y2="1">
+      <stop stop-color="#0b1233"/><stop offset="1" stop-color="#273271"/>
+    </linearGradient>
+    <linearGradient id="dusk" x2="0" y2="1">
+      <stop stop-color="#ffcf88"/><stop offset="1" stop-color="#ff79a9"/>
+    </linearGradient>
+    <path id="four" fill="url(#dusk)" d="M24 0H44V40H52V52H44V68H30V52H0V32H6V24H12V16H18V8H24ZM30 14H26V22H20V30H14V40H30Z" fill-rule="evenodd"/>
+    <path id="star" d="M-1-5H1V-1H5V1H1V5H-1V1H-5V-1H-1Z" fill="#ffdc99"/>
+    <clipPath id="frame"><rect width="400" height="164" rx="12"/></clipPath>
+  </defs>
+  <style>
+    @keyframes doze{0%,100%{transform:translateY(2px)}50%{transform:translateY(-3px)}}
+    @keyframes blink{0%,100%{opacity:.35}50%{opacity:1}}
+    .file{animation:doze 4s ease-in-out infinite}
+    .stars{animation:blink 3s ease-in-out infinite}
+    @media(prefers-reduced-motion:reduce){.file,.stars{animation:none}}
+  </style>
+  <g clip-path="url(#frame)">
+    <rect width="400" height="164" fill="url(#sky)"/>
+    <path fill="#101b46" d="M0 164V90H14V79H30V107H50V90H58V84H66V91H75V130H90V119H122V138H166V149H226V137H256V128H280V139H312V108H328V82H334V71H340V82H349V116H370V96H381V61H400V164Z"/>
+    <path fill="#0b1333" d="M0 128H29V118H44V128H63V146H116V154H280V148H313V138H356V111H371V129H400V164H0Z"/>
+    <path fill="#fcb980" d="M7 102h4v5H7zm12-11h4v5h-4zm14 39h4v5h-4zm22-23h4v5h-4zm10-9h4v5h-4zm267-3h4v5h-4zm9 10h4v5h-4zm20 12h4v5h-4zm26-44h4v5h-4zm0 20h4v5h-4z"/>
+    <g class="stars">
+      <use xlink:href="#star" x="48" y="46"/><use xlink:href="#star" x="147" y="23"/>
+      <use xlink:href="#star" x="328" y="31"/><use xlink:href="#star" x="368" y="65"/>
+      <path fill="#98cffc" d="M78 20h3v3h-3zm-54 42h3v3h-3zm149-31h3v3h-3zm135 48h3v3h-3zm56-62h3v3h-3z"/>
+    </g>
+    <use xlink:href="#four" x="91" y="50"/><use xlink:href="#four" x="257" y="50"/>
+    <path fill="#121940" d="M173 133h54v4h-54z"/>
+    <g class="file">
+      <path fill="#8eb2fa" d="M174 48H213L232 67V122H174Z"/>
+      <path fill="#e1efff" d="M170 44H210V64H230V118H170Z"/>
+      <path fill="#96b9f4" d="M214 44V60H230V56H226V52H222V48H218V44Z"/>
+      <path fill="#26305a" d="M181 81h4v4h8v-4h4v8h-16zm22 0h4v4h8v-4h4v8h-16zm-7 15h8v4h-8z"/>
+      <path fill="#ff8fa8" d="M177 92h9v4h-9zm37 0h9v4h-9z"/>
+      <path fill="#74f6d5" d="M226 29h11v4h-4v3h-3v2h7v3h-11v-4h3v-3h3v-2h-6zM244 12h14v4h-4v4h-4v4h8v4h-14v-5h3v-4h4v-3h-7z"/>
+    </g>
+  </g>
+</svg>

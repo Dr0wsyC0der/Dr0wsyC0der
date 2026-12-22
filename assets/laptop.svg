@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="32" height="32" viewBox="0 0 32 32" shape-rendering="crispEdges">
+  <style>
+    @keyframes input {0%,8%{transform:scaleX(0)}55%,92%{transform:scaleX(1)}100%{transform:scaleX(0)}}
+    @keyframes cursor {0%,48%{opacity:1}50%,100%{opacity:0}}
+    .input{animation:input 3.8s steps(6,end) infinite}
+    .cursor{animation:cursor 1.15s steps(1,end) infinite}
+    @media(prefers-reduced-motion:reduce){.input,.cursor{animation:none}}
+  </style>
+  <path fill="#343663" d="M4 4h24v2h2v18h2v4h-2v2H2v-2H0v-4h2V6h2Z"/>
+  <path fill="#8494e5" d="M4 6h24v18H4z"/>
+  <path fill="#111a3d" d="M6 8h20v14H6z"/>
+  <path fill="#4ce9d2" d="M8 10h8v2H8zm2 4h4v2h-4z"/>
+  <path fill="#ffb951" d="M18 10h5v2h-5z"/>
+  <g transform="translate(15 14)"><path class="input" d="M0 0h9v2H0z" fill="#ed8ade"/></g>
+  <path class="cursor" fill="#d0eeff" d="M8 18h5v2H8z"/>
+  <path fill="#b3d2fd" d="M1 24h11v2h8v-2h11v3H1z"/>
+  <path fill="#7e8dce" d="M2 27h28v1H2z"/>
+</svg>
